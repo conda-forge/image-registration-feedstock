@@ -14,6 +14,6 @@ bot:
   # inspection: hint-all  # generate hints using all methods
   # inspection: hint-source  # generate hints using only source code
   # inspection: hint-grayskull  # generate hints using only grayskull
-  inspection: update-all  # update recipe using all methods
+  inspection: update      # update recipe using all methods
   # inspection: update-source  # update recipe using only source code
   # inspection: update-grayskull  # update recipe using only grayskull
